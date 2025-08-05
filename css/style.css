@@ -1,0 +1,733 @@
+/* Global font */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  transition: background-color 0.3s ease-in-out;
+
+}
+
+.navbar.scrolled {
+  background-color: rgba(25, 24, 24, 0.8);
+  display: flex;
+  justify-content: center;
+}
+
+/* Hero Section */
+.hero-section {
+  background: url('../assets/images/hero-section.jpg') no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: -1;
+}
+
+.hero-section .container {
+  z-index: 2;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 15px;
+}
+
+.container .img-fluid {
+  height: 50px;
+    width: auto;
+    margin: 0 auto;
+    border-radius: 50%;
+}
+.container h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+.container p{
+    font-size: 1.2rem;
+    color: #929090;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+.container .btn.btn-primary.btn-lg.me-3{
+  background-color: #007bff;
+  padding: 15px 30px;
+  font-size: 0.8rem;
+  
+}
+.container .btn.btn-primary.btn-lg.me-3:hover {
+  background-color: #0056b3;
+  transform: translateY(-5px) scale(0.95); /* Lifts and slightly scales up */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.container .btn.btn-outline-light.btn-lg {
+  border: 2px solid #fff;
+  padding: 15px 30px;
+  font-size: 0.8rem;
+}
+
+.hero-section .container {
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+
+
+/* Card Hover */
+.card:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
+
+/* About Section */
+#about img {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 50px;
+}
+
+
+
+
+
+
+/* Help Section Cards - Upgraded */
+.help-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  border: 1px solid #e0e0e0;
+  padding: 30px 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  height: 100%;
+  text-align: center;
+}
+
+.help-card:hover {
+  transform: translateY(-10px) scale(1.01);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Icon styling */
+.help-card i {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.help-card:hover i {
+  transform: scale(1.2);
+}
+
+/* Card titles */
+.help-card h5 {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+/* Card text */
+.help-card p {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+/* Buttons inside cards */
+.help-card .btn {
+  font-size: 14px;
+  padding: 8px 20px;
+  border-radius: 50px;
+  transition: background-color 0.3s;
+}
+
+/* Specific color tweaks */
+.help-card .btn-outline-primary:hover {
+  background-color: #0d6efd;
+  color: #fff;
+}
+
+.help-card .btn-outline-success:hover {
+  background-color: #198754;
+  color: #fff;
+}
+
+.help-card .btn-outline-warning:hover {
+  background-color: #ffc107;
+  color: #000;
+}
+
+#help {
+  background: #f1f4f8; /* very soft gray-blue */
+  padding: 80px 0;
+}
+
+
+/* Unify button style */
+.help-card .btn {
+  padding: 10px 24px;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.help-card .btn-outline-primary {
+  color: #0d6efd;
+  border: 2px solid #0d6efd;
+}
+.help-card .btn-outline-primary:hover {
+  background: #0d6efd;
+  color: #fff;
+}
+
+.help-card .btn-outline-success {
+  color: #198754;
+  border: 2px solid #198754;
+}
+.help-card .btn-outline-success:hover {
+  background: #198754;
+  color: #fff;
+}
+
+.help-card .btn-outline-warning {
+  color: #ffc107;
+  border: 2px solid #ffc107;
+}
+.help-card .btn-outline-warning:hover {
+  background: #ffc107;
+  color: #000;
+}
+
+.help-card {
+  background: linear-gradient(to bottom right, #fff, #fdfdfd);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+.help-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.1);
+}
+
+#help h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #222;
+}
+
+#help .help-text {
+    text-align:center; 
+    color:#555; 
+    margin-top:-30px; 
+    margin-bottom:40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#help .container.text-center {
+  padding-bottom: 100px;
+}
+
+
+/* About Section */
+.about-section-split {
+  background-color: #3545461b;
+  padding: 80px 40px;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-image {
+  flex: 1 1 400px;
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.about-image:hover {
+  transform: scale(1.05);
+  transition: transform 0.2s ease;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.image-overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  width: 100%;
+  padding: 20px;
+  font-style: italic;
+  font-size: 16px;
+  text-align: center;
+}
+
+.about-content {
+  flex: 1 1 500px;
+  color: #333;
+}
+
+.about-content h2 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  font-family:cursive;
+}
+
+.about-content p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  color: #444;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.about-stats-grid {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+
+.stat-item:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.stat-item {
+  flex: 1;
+  min-width: 120px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.stat-item h3 {
+  font-size: 28px;
+  color: #2c7be5;
+  margin-bottom: 10px;
+}
+
+.stat-item p {
+  font-size: 16px;
+  color: #666;
+  font-family:monospace;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #2c7be5;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #1a5fd1;
+    transform: translateY(-3px);
+}
+
+.cta-button:hover {
+  background-color: #004bb5;
+  transform: scale(1.05);
+}
+
+
+/* Volunteer Form Styling */
+.volunteer-form-container {
+  background-color: #f4f6f8;
+  padding: 60px 20px;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.volunteer-form-container h2 {
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #333;
+}
+
+.volunteer-form-container .form-label {
+  font-weight: 500;
+  color: #444;
+}
+
+.volunteer-form-container .form-control {
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s;
+}
+
+.volunteer-form-container .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: none;
+}
+
+.volunteer-form-container textarea {
+  resize: none;
+}
+
+.volunteer-form-container .btn {
+  border-radius: 8px;
+  padding: 10px 25px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.volunteer-form-container .btn-success {
+  background-color: #28a745;
+  border: none;
+}
+
+.volunteer-form-container .btn-success:hover {
+  background-color: #218838;
+}
+
+#volunteerForm {
+  max-width: 600px;
+  margin: 10px auto;
+}
+
+.container.volunteer-form-container {
+    padding: 150px;
+    background-image: url('../assets/images/vol-img.avif');
+    background-size: cover;
+    background-position: center;
+}
+
+.volunteer-form-container .form-control {
+  font-weight: 600;
+  color: #333;
+  margin: auto;
+}
+.volunteer-form-container h2{
+    text-align: center;
+    color:whitesmoke;
+    font-family: 'Poppins', sans-serif;
+}
+
+.bg-dark.text-white.text-center.py-3{
+    background-color: #343a40;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.volunteer-form-container .mb-3{
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 10px 0;
+  background-color: #fff; /* or #f9f9f9 depending on your theme */
+  font-size: 14px;
+  color: #777;
+  margin-top: 10px;
+}
+
+.footer-line {
+  width: 40px;
+  border: 2px solid #ccc;
+  margin: 0 auto 10px auto;
+}
+
+
+
+
+/* Volunteer Form Container */
+.volunteer-form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Form Heading */
+.vol-head {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+
+/* Label styling */
+form .form-label {
+  font-weight: 500;
+  color: #444;
+}
+
+.navbar.navbar-expand-lg.navbar-dark.bg-primary .container img {
+    height: 60px;
+    width: auto;
+    margin: 0 auto;
+    border-radius: 50%;
+}
+
+/* Input and textarea styling */
+form .form-control {
+  border-radius: 8px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+form .form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+}
+
+#volunteerForm{
+    max-width: 600px;
+    max-height: 200px;
+    margin: 0 auto;
+}
+
+/* Submit Button */
+form .btn-success {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+form .btn-success:hover {
+  background-color: #218838;
+  transform: scale(1.03);
+}
+
+/* Footer fix for form page */
+footer {
+  margin-top: 60px;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* Responsive Tweaks */
+@media (max-width: 576px) {
+  .volunteer-form-container {
+    padding: 30px 15px;
+  }
+
+  .volunteer-form-container h2 {
+    font-size: 18px;
+  }
+  .volunteer-form-container .form-label {
+    font-size: 10px;
+    text-align: left;
+  }
+  .volunteer-form-container .form-control{
+    padding-left: 0%;
+    position: relative;
+  }
+  .volunteer-form-container .mb-3 {
+    margin-bottom: 0.5rem;
+  }
+  .container.volunteer-form-container{
+    padding: 100px 20px;
+  }
+  .btn.btn-success{
+    width: 20%;
+    padding: 10px;
+    font-size: 10px;
+    border-radius: 8px;
+  }
+  #volunteerForm .btn.btn-success {
+    max-width: 100%;
+    margin: 0 140px;
+  }
+  .bg-dark.text-white.text-center.py-3{
+    background-color: #343a40;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 10px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: 70vh;
+    text-align: center;
+  }
+
+  .hero-section h1 {
+    font-size: 0.95rem;
+    margin-top: 100px;
+  }
+
+  .hero-section p {
+    font-size: 0.85rem;
+    padding: 0 15px;
+  }
+
+  .hero-section .btn {
+    width: 100px;
+    margin: 10px auto;
+    height: 50px;
+
+  }
+  .container .img-fluid{
+    height: 30px;
+    width: auto;
+    margin: 0 auto;
+    border-radius: 50%;
+  }
+  .container .navbar-toggler .navbar-toggler-icon{
+    height: 20px;
+    width: 20px;
+  }
+  .container .btn.btn-primary.btn-lg.me-3 {
+    padding: 10px 20px;
+    font-size: 0.7rem;
+  }
+  .container .btn.btn-outline-light.btn-lg {
+    padding: 10px 20px;
+    font-size: 0.65rem;
+  }
+  #help .mb-5.fw-bold {
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+  }
+  #help .help-text{
+    font-size: 0.8rem;
+    margin-top: -20px;
+    margin-bottom: 30px;
+  }
+  .help-card {
+    padding: 10px;
+    height: 50%;
+    width: 70%;
+    margin: 10px auto;
+    margin-bottom: auto;
+    
+  }
+  .btn.btn-outline-primary.btn-sm{
+    padding: 8px 16px;
+    font-size: 0.5rem;
+  }
+  .help-card p {
+    font-size: 0.8rem;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+  .help-card h5 {
+    font-size: 1.0rem;
+  }
+  .help-card i {
+    font-size: 1.5rem;
+  }
+  .btn.btn-outline-success.btn-sm{
+    padding: 8px 16px;
+    font-size: 0.5rem;
+  }
+  .btn.btn-outline-warning.btn-sm{
+    padding: 8px 16px;
+    font-size: 0.5rem;
+  }
+  .about-image {
+    width: 100%;
+    height: auto;
+    flex: 1 1 100%;
+  }
+    .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .image-overlay{
+    width: 100%;
+    margin: 0 auto;
+    font-size: 0.7rem;
+  }
+  .about-content h2{
+    font-size: 1.1rem;
+  }
+  .about-content p {
+    font-size: 0.9rem;
+  }
+    .about-content {
+    padding: 0 10px;
+  }
+  .stat-item {
+    padding: 15px;
+    height: 10vh;
+  }
+  .stat-item p{
+    font-size: 0.8rem;
+  }
+  .stat-item h3 {
+    font-size: 1.2rem;
+  }
+    .about-stats-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .cta-button {
+    padding: 10px 20px;
+    font-size: 0.5rem;
+    margin-top: 20px;
+  }
+  .footer{
+    padding: 20px 0;
+    height: min-content;
+  }
+  .footer p{
+    font-size: 0.7rem;
+  }
+
+}

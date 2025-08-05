@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html"><img src="assets/images/ngo-logo.jpg" height="30" alt="Logo" /></a>
+  </div>
+</nav>
+<div class="container volunteer-form-container">
+  <h2 class="vol-head">Volunteer With Us</h2>
+  <form id="volunteerForm">
+    <div class="mb-3">
+      <label for="name" class="form-label">Full Name</label>
+      <input type="text" class="form-control" id="name" required />
+    </div>
+    <div class="mb-3">
+      <label for="email" class="form-label">Email address</label>
+      <input type="email" class="form-control" id="email" required />
+    </div>
+    <div class="mb-3">
+      <label for="phone" class="form-label">Phone Number</label>
+      <input type="tel" class="form-control" id="phone" required />
+    </div>
+    <div class="mb-3">
+      <label for="interest" class="form-label">Why do you want to volunteer?</label>
+      <textarea class="form-control" id="interest" rows="3" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-success">Submit</button>
+  </form>
+</div>
+
+<footer class="bg-dark text-white text-center py-3">
+  &copy; 2025 Our NGO. All rights reserved.
+</footer>
+
+</body>
+</html>
