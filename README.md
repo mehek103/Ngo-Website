@@ -50,7 +50,7 @@ A responsive and dynamic website built for a Non-Governmental Organization (NGO)
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/ngo-website.git
+   git clone https://github.com/mehek103/ngo-website.git
    ```
 
 
